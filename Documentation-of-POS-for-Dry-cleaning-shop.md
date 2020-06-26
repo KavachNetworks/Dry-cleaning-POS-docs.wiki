@@ -18,7 +18,6 @@ This is a web based point-of-sale for dry clean shops to enable dry cleaners to 
 * **Deals and Discounts** - Provide discount coupons for regular customers		
 * **Multi-store Management**- Manage all the stores of the dry cleaner		
 * **Weekly report for dry cleaner**- Generate report of profits and losses		
-* **Communication system** - Interaction with customers		
-* **Shop location and map** - Shops location		
+* **Communication system** - Interaction with customers			
 * **Report for customer** - To inform the customers about the status of their order		
 * **Order delivery notifications** - To send sms and email to customer 		 
